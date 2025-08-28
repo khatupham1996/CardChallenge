@@ -1,0 +1,80 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background: #f4d04e;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.card {
+  width: 384px;
+  height: 522px;
+  border: 1px solid black;
+  background: #fff;
+  border-radius: 20px;
+  margin-top: 20px;
+}
+.card-item {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 24px;
+  gap: 24px;
+  background: #ffffff;
+  border: 1px solid #111111;
+  box-shadow: 8px 8px 0px #000000;
+  border-radius: 20px;
+}
+.card-item__content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 0px;
+  gap: 12px;
+}
+.card-item__category {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  padding: 4px 12px;
+  gap: 8px;
+  background: #f4d04e;
+  border-radius: 4px;
+}
+.card-item__date {
+  font-family: "Figtree";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 150%;
+  color: #111111;
+}
+
+.card-item__desc {
+  font-family: "FigTree";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 24px;
+  color: #6b6b6b;
+}
+.card-author {
+  display: flex;
+  align-items: center;
+  padding: 0;
+  margin-top: 24px;
+  gap: 12px;
+}
+.card-author__name {
+  font-family: "Figtree";
+  font-style: normal;
+  font-weight: 800;
+  font-size: 14px;
+  line-height: 150%;
+  color: #111111;
+}
